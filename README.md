@@ -1,4 +1,4 @@
-# Usman Ayomide
+# Ayomide
 
 JavaScript developer building wallet-safety tools for Web3. Node and Express on the back end, React on the front, ethers v6 for the chain. Self-taught, shipping in public.
 
@@ -38,6 +38,5 @@ More in my [repositories](https://github.com/maleficboss?tab=repositories).
 
 - X: [@maleficboss](https://x.com/maleficboss)
 - LinkedIn: [maleficboss](https://linkedin.com/in/maleficboss)
-- Email: oyebamijiusmanayomide@gmail.com
 
 Open to freelance and contract work.
