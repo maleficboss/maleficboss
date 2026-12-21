@@ -1,32 +1,27 @@
 # Ayomide
 
-Developer building wallet-safety tools in JavaScript and smart contracts in Rust/Soroban on Stellar. Node and Express on the back end, React on the front, ethers v6 for Ethereum. Self-taught, shipping in public.
+Developer building wallet-safety and decision-support tools in JavaScript and TypeScript. Node and Express on the back end, React on the front, ethers v6 for Ethereum. Self-taught, shipping in public.
 
-## Open source: Stellar (Drips Wave)
+## Lead project
 
-13 pull requests merged across 9 Stellar projects, Nov 21 to Dec 8, 2026.
+### Shipping disruption agent
+[Live demo](https://maleficboss.github.io/shipping-disruption-agent/) · [Repo](https://github.com/maleficboss/shipping-disruption-agent)
 
-**Soroban contracts (Rust)**
-- TrusTrove: [maximum time-to-maturity funding rule](https://github.com/TrusTrove/TrusTrove-contract/pull/1219), [proptest that rejects out-of-range discounts](https://github.com/TrusTrove/TrusTrove-contract/pull/1225), [deterministic test seed reporting](https://github.com/TrusTrove/TrusTrove-contract/pull/1224)
-- Support Me: [validate admin proposals at proposal time](https://github.com/ssupportme/support-me/pull/591), [remove dead initialize entrypoints](https://github.com/ssupportme/support-me/pull/589)
-- Ballast: [require strictly increasing margin thresholds](https://github.com/DevTobis/ballast/pull/1156)
-- AccessLayer: [storage key registry with collision, golden and lint tests](https://github.com/accesslayerorg/accesslayer-contracts/pull/1335)
+When a security event hits a container ship's route, this builds a decision card for the people who have to make the call. The test case replays the Strait of Hormuz closure of 1 March 2026, using only what was public by then.
 
-**SDKs and tooling**
-- StellarCred: [configurable backoff and jitter for Horizon and RPC polling](https://github.com/ToluLabs/StellarCred/pull/1134), [issuer signing key compromise runbook](https://github.com/ToluLabs/StellarCred/pull/1162)
-- Prism: [what-if re-simulation CLI command](https://github.com/Toolbox-Lab/Prism/pull/538)
+- Compares five options: continue, hold, divert, reroute or turn back
+- Checks fuel, cost and risk for each one, then recommends a plan
+- Drafts the messages, but a named person must approve each one and nothing is ever sent
+- Labels every number with a source and date, or the word "assumed"
 
-**Apps**
-- Zendvo: [DELETE endpoint to unlink a bank account](https://github.com/zendvolabs/zendvo/pull/498)
-- AccessLayer: [key rental marketplace](https://github.com/accesslayerorg/accesslayer-client/pull/1362)
-- LumenBazaar: [saved discovery searches with local-only privacy controls](https://github.com/LumenRoute/lumenbazaar-frontend/pull/138)
+I led a team of three and built the card model, the card page, the approval service and the data pipeline. A teammate built the evaluation tests.
 
 ## Building now
 
 ### Wallet Approval Scanner
 [Live](https://wallet-approval-scanner.onrender.com) · [Repo](https://github.com/maleficboss/wallet-approval-scanner)
 
-Enter a wallet address and see every ERC-20 approval it has given out, with unlimited approvals flagged.
+Enter a wallet address and see the ERC-20 approvals it has given out, with unlimited approvals flagged.
 
 - Express backend pulls approval logs with `eth_getLogs`, scanning the last 300 blocks in 10-block chunks
 - Reads the live allowance, decimals and symbol for each token and spender pair
@@ -43,15 +38,25 @@ Enter a wallet address and see every ERC-20 approval it has given out, with unli
 
 A live crypto dashboard on the CoinGecko API that tracks prices and market data in real time. Deployed on Render. Its 27-second demo was shared by a CoinGecko PM ([post](https://x.com/maleficboss/status/2074777038943137841)).
 
+## Open source: Stellar (Drips Wave)
+
+9 merged pull requests across 5 Stellar projects, November and December 2026.
+
+- Astral Loom widgets: [interactive widget playground with a live theme editor](https://github.com/astral-loom/astral-loom-widgets/pull/221), [testnet funding button](https://github.com/astral-loom/astral-loom-widgets/pull/219), [zoom and long-text overflow fixes](https://github.com/astral-loom/astral-loom-widgets/pull/228), [race-condition tests](https://github.com/astral-loom/astral-loom-widgets/pull/223)
+- StellarCred: [configurable backoff and jitter for Horizon and RPC polling](https://github.com/ToluLabs/StellarCred/pull/1134), [issuer signing key compromise runbook](https://github.com/ToluLabs/StellarCred/pull/1162)
+- Zendvo: [DELETE endpoint to unlink a bank account](https://github.com/zendvolabs/zendvo/pull/498)
+- AccessLayer: [key rental marketplace](https://github.com/accesslayerorg/accesslayer-client/pull/1362)
+- LumenBazaar: [saved discovery searches with local-only privacy controls](https://github.com/LumenRoute/lumenbazaar-frontend/pull/138)
+
 More in my [repositories](https://github.com/maleficboss?tab=repositories).
 
 ## Stack
 
-- **Languages:** JavaScript · TypeScript · Rust
+- **Languages:** JavaScript · TypeScript · Python
 - **Back end:** Node.js · Express · EJS · REST APIs
 - **Front end:** React
 - **Database:** PostgreSQL
-- **Web3:** Soroban (Stellar) · ethers v6 · Alchemy
+- **Web3:** ethers v6 · Alchemy
 
 ## Connect
 
