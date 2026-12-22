@@ -27,9 +27,10 @@ Enter a wallet address and see the ERC-20 approvals it has given out, with unlim
 - Reads the live allowance, decimals and symbol for each token and spender pair
 - Flags unlimited approvals (`MaxUint256` and max `uint96`)
 - Server errors return a fixed message, never the raw provider response. I leaked an API key that way once, rotated it and closed the hole.
+- Revokes an approval from the connected wallet, then re-reads the allowance and only reports success if it is zero
 - React frontend, running on Sepolia for now
 
-**Next:** wallet connect, then a simulator that shows what a transaction will do before you sign it. I'm building that part after a run-in with a drainer contract.
+**Next:** a simulator that shows what a transaction will do before you sign it. I'm building that part after a run-in with a drainer contract.
 
 ## Shipped
 
