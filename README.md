@@ -61,6 +61,7 @@ More in my [repositories](https://github.com/maleficboss?tab=repositories).
 
 ## Connect
 
+- Website: [maleficboss.vercel.app](https://maleficboss.vercel.app)
 - X: [@maleficboss](https://x.com/maleficboss)
 - LinkedIn: [maleficboss](https://linkedin.com/in/maleficboss)
 - Telegram: [@malefic_boss](https://t.me/malefic_boss)
