@@ -18,7 +18,7 @@ I led a team of three and built the card model, the card page, the approval serv
 
 ## Building now
 
-### Wallet Approval Scanner
+### NAC, a wallet approval scanner
 [Live](https://wallet-approval-scanner.onrender.com) · [Repo](https://github.com/maleficboss/wallet-approval-scanner)
 
 Enter a wallet address and see the ERC-20 approvals it has given out, with unlimited approvals flagged.
